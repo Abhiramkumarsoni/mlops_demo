@@ -1,0 +1,10 @@
+/data
+/models
+
+
+# to remove file  
+# git rm -r models
+# to check  the gitnored status
+#git status --ignored
+# to chec the changes in each file 
+#git diff --cached --stat
